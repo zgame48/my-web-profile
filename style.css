@@ -1,18 +1,28 @@
 /* ภารกิจที่ 2: จัดสไตล์ <body> */
 body {
-  background-color: papayawhip;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
   font-family: Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+/* หัวข้อหลัก */
+header h1 {
+  text-align: center;
+  color: #7a3e1d;
 }
 
 /* ภารกิจที่ 3: จัดสไตล์ .card */
 .card {
   width: 300px;
   background-color: #ffffff;
-  border: 1px solid #dddddd;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border: 1px solid #f3d5c0;
+  border-top: 6px solid #ff7e5f;
+  box-shadow: 0 8px 20px rgba(122, 62, 29, 0.2);
   margin: 20px auto;
   padding: 20px;
-  border-radius: 8px;
+  border-radius: 12px;
 }
 
 /* ภารกิจที่ 4: จัดสไตล์รูปภาพ <img> */
@@ -20,15 +30,16 @@ body {
   width: 150px;
   height: 150px;
   object-fit: cover;
+  object-position: center top;
   border-radius: 50%;
+  border: 4px solid #ff7e5f;
   display: block;
   margin: 0 auto 15px;
-  object-position: center top;
 }
 
 /* ภารกิจที่ 5: จัดสไตล์ชื่อ #profile-name */
 #profile-name {
-  color: #333333;
+  color: #d9480f;
   text-align: center;
 }
 
@@ -36,10 +47,30 @@ body {
 .bio {
   color: #666666;
   font-size: 14px;
+  text-align: center;
+}
+
+/* หัวข้อ "ทักษะของฉัน" */
+.card h3 {
+  color: #7a3e1d;
+  border-bottom: 2px solid #ffd8c2;
+  padding-bottom: 6px;
 }
 
 /* ภารกิจที่ 7: จัดสไตล์ <ul> */
 ul {
   list-style-type: none;
   padding-left: 0;
+}
+
+/* แต่ละทักษะเป็นแท็กสีส้ม */
+ul li {
+  display: inline-block;
+  background-color: #fff1e6;
+  color: #d9480f;
+  border: 1px solid #ffc9a8;
+  padding: 4px 12px;
+  margin: 4px 4px 4px 0;
+  border-radius: 20px;
+  font-size: 14px;
 }
